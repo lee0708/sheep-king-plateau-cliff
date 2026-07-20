@@ -1,0 +1,11 @@
+# 系统文件
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# 临时文件
+*.tmp
+*.temp
+~$*
+
+# 注意：剧本docx文件保留在仓库中
